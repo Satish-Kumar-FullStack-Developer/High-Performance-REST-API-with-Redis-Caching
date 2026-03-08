@@ -1,0 +1,8 @@
+# docker-compose.yml (DEPRECATED - Docker has been removed from this project)
+#
+# To run the application locally:
+# 1. Install MongoDB locally or use MongoDB Compass
+# 2. Install dependencies: npm install  
+# 3. Start the server: npm start
+#
+# The application will connect to MongoDB at localhost:27017
